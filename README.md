@@ -26,7 +26,7 @@ A full-stack e-commerce storefront and admin dashboard migrated from **React 19 
 - **ZAIN PRO Search & Category Console** with live filtering and category icons
 - **All Products with Infinite Scroll** (`IntersectionObserver`) — loads paginated Laravel API results automatically
 - **Product Details (`/products/[id]`)** with dynamic SEO metadata, Open Graph preview tags, and optimized `<Image />`
-- **Persistent Wishlist (`❤️`)** synced across the storefront and profile using `useSyncExternalStore`
+- **Persistent Wishlist** synced across the storefront and profile using `useSyncExternalStore`
 - **Shopping Cart (`/cart`) & Checkout (`/checkout`)** powered by Laravel Sanctum API and **Server Actions**
 - **Customer Profile (`/profile`)** with tabbed views: Order History, Account Security, Wishlist, and Personal Info
 - **Dark / Light Mode** toggle with zero hydration mismatch
