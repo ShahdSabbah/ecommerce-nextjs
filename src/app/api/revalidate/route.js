@@ -5,7 +5,15 @@ export async function POST(request) {
   const body = await request.json().catch(() => ({}));
   const { secret, productId } = body;
 
-  if (secret !== (process.env.REVALIDATE_SECRET || "zain-secret-123")) {
+  const expectedSecret = process.env.REVALIDATE_SECRET;
+  if (!expectedSecret) {
+    return NextResponse.json(
+      { message: "Revalidation secret is not configured" },
+      { status: 500 }
+    );
+  }
+
+  if (secret !== expectedSecret) {
     return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
   }
 
